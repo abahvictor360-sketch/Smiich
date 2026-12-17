@@ -161,13 +161,17 @@
   window.addEventListener("scroll", onScroll, { passive: true });
   onScroll();
 
-  burger.addEventListener("click", () => {
-    const open = nav.classList.toggle("is-open");
+  const setMenu = (open) => {
+    nav.classList.toggle("is-open", open);
     burger.setAttribute("aria-expanded", String(open));
-  });
-  nav.addEventListener("click", (e) => {
-    if (e.target.matches("a")) { nav.classList.remove("is-open"); burger.setAttribute("aria-expanded", "false"); }
-  });
+    burger.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    document.documentElement.classList.toggle("menu-open", open);
+  };
+  burger.addEventListener("click", () => setMenu(!nav.classList.contains("is-open")));
+  nav.addEventListener("click", (e) => { if (e.target.closest("a")) setMenu(false); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && nav.classList.contains("is-open")) { setMenu(false); burger.focus(); } });
+  document.addEventListener("click", (e) => { if (nav.classList.contains("is-open") && !e.target.closest("#header")) setMenu(false); });
+  window.matchMedia("(min-width: 961px)").addEventListener("change", (m) => { if (m.matches) setMenu(false); });
 
   /* ---------- Reveal + counters ---------- */
   const animateCount = (el) => {

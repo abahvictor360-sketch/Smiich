@@ -7,7 +7,8 @@ Pure HTML, CSS and JavaScript, no build step. Open `index.html` or deploy the fo
 ```
 index.html            Home (hero, highlights, links to every page)
 about.html            About: who we are, stats, mission/vision/values, why SMIICH
-services.html         Services + how we work
+services.html         Services overview + how we work + FAQs
+services/*.html       One page per service (overview, what's included, specialists, FAQs)
 team.html             Team profiles (click for full bio) + team profile table
 clients.html          Client testimonial + client list
 contact.html          Contact details, form and map
@@ -33,6 +34,7 @@ Drop files with these exact names into `assets/images/` and the site picks them 
 | `service-tax.jpg` | "Taxation & Compliance" card | 800×500 |
 | `about.jpg` | "Who We Are" cross-shaped image | 1000×1000, square |
 | `why.jpg` | "Why Choose SMIICH" section | 900×1000, portrait |
+| `services/audit-and-assurance.jpg` (and the other 5 in `services/`) | Top image on each service page | 1000×625 |
 | `team/akogwu-chris.jpg` | Team: Akogwu Chris Akogwu | 800×840, portrait |
 | `team/ameh-michael.jpg` | Team: Ameh Michael Apeh | 〃 |
 | `team/ajiga-isaac.jpg` | Team: Ajiga Isaac Adah | 〃 |

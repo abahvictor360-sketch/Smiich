@@ -29,6 +29,12 @@ Equal Access International, German Development Corp., IDASA (Initiative for Data
 - [Home](https://smiich.vercel.app/): overview and frequently asked questions
 - [About](https://smiich.vercel.app/about): who we are, mission, vision and core values
 - [Services](https://smiich.vercel.app/services): all services, how we work and service FAQs
+  - [Audit and Assurance](https://smiich.vercel.app/services/audit-and-assurance)
+  - [Taxation](https://smiich.vercel.app/services/taxation)
+  - [Accounting](https://smiich.vercel.app/services/accounting)
+  - [Head Hunting and HR](https://smiich.vercel.app/services/head-hunting-and-hr)
+  - [Company Law](https://smiich.vercel.app/services/company-law)
+  - [Training and Performance Management](https://smiich.vercel.app/services/training-and-performance-management)
 - [Team](https://smiich.vercel.app/team): consultant profiles and qualifications
 - [Clients](https://smiich.vercel.app/clients): client list and testimonial
 - [Contact](https://smiich.vercel.app/contact): address, phone, email, map and consultation form

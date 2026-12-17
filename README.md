@@ -5,7 +5,13 @@ Pure HTML, CSS and JavaScript — no build step. Open `index.html` or deploy the
 
 ## Structure
 ```
-index.html            Page content
+index.html            Home (hero, highlights, links to every page)
+about.html            About: who we are, stats, mission/vision/values, why SMIICH
+services.html         Services + how we work
+team.html             Team profiles (click for full bio) + team profile table
+clients.html          Client testimonial + client list
+contact.html          Contact details, form and map
+vercel.json           Clean URLs on Vercel (/about instead of /about.html)
 assets/css/style.css  Black / red / white theme
 assets/js/main.js     Team profiles, menu, animations, contact form
 assets/images/        Photos and logo
@@ -17,7 +23,7 @@ Drop files with these exact names into `assets/images/` — the site picks them 
 
 | File | Where it shows | Suggested size |
 |------|----------------|----------------|
-| `hero.jpg` | Main banner (right) | 1200×1200, square |
+| `hero.jpg` | Home page banner (right) | 1200×1200, square |
 | `service-audit.jpg` | "Audit & Assurance" card | 800×500 |
 | `service-tax.jpg` | "Taxation & Compliance" card | 800×500 |
 | `about.jpg` | "Who We Are" cross-shaped image | 1000×1000, square |

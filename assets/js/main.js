@@ -120,6 +120,7 @@
   /* ---------- Modal ---------- */
   const modal = document.getElementById("modal");
   let lastFocus = null;
+  if (modal) {
   function openModal(i) {
     const m = TEAM[i];
     document.getElementById("modalName").textContent = m.name;
@@ -150,6 +151,7 @@
   });
   modal.addEventListener("click", (e) => { if (e.target.hasAttribute("data-close")) closeModal(); });
   document.addEventListener("keydown", (e) => { if (e.key === "Escape" && modal.classList.contains("is-open")) closeModal(); });
+  }
 
   /* ---------- Header / nav ---------- */
   const header = document.getElementById("header");
@@ -166,20 +168,6 @@
   nav.addEventListener("click", (e) => {
     if (e.target.matches("a")) { nav.classList.remove("is-open"); burger.setAttribute("aria-expanded", "false"); }
   });
-
-  // Active link on scroll
-  const links = [...document.querySelectorAll(".nav__link")];
-  const sections = links.map((l) => document.querySelector(l.getAttribute("href"))).filter(Boolean);
-  if ("IntersectionObserver" in window) {
-    const spy = new IntersectionObserver((entries) => {
-      entries.forEach((en) => {
-        if (en.isIntersecting) {
-          links.forEach((l) => l.classList.toggle("is-active", l.getAttribute("href") === "#" + en.target.id));
-        }
-      });
-    }, { rootMargin: "-45% 0px -50% 0px" });
-    sections.forEach((s) => spy.observe(s));
-  }
 
   /* ---------- Reveal + counters ---------- */
   const animateCount = (el) => {
@@ -217,7 +205,7 @@
   /* ---------- Contact form → opens the visitor's email app ---------- */
   const form = document.getElementById("contactForm");
   const note = document.getElementById("formNote");
-  form.addEventListener("submit", (e) => {
+  if (form) form.addEventListener("submit", (e) => {
     e.preventDefault();
     let ok = true;
     form.querySelectorAll("[required]").forEach((f) => {

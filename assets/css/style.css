@@ -550,3 +550,74 @@ input:focus, select:focus, textarea:focus { outline: 2px solid var(--red); borde
   .modal__head { flex-direction: column; align-items: flex-start; }
   .logo__word { font-size: 26px; }
 }
+
+/* =========================================================
+   Multi-page additions
+   ========================================================= */
+.page-banner {
+  position: relative; overflow: hidden; background: var(--black);
+  padding: 110px 0 100px; color: rgba(255,255,255,.75);
+}
+.page-banner::before {
+  content: ""; position: absolute; width: 560px; height: 560px; right: -120px; top: -220px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(215,25,28,.5), transparent 65%); pointer-events: none;
+}
+.page-banner .tri { position: absolute; width: 0; height: 0; }
+.page-banner .tri--a { border-top-color: var(--red); }
+.page-banner .tri--b { border-top-color: var(--white); opacity: .9; }
+.page-banner .tri--c { border-bottom-color: rgba(255,255,255,.25); }
+.page-banner__bigtext {
+  position: absolute; right: -10px; bottom: -30px; font-family: var(--font-head); font-weight: 800;
+  font-size: clamp(90px, 15vw, 210px); line-height: 1; color: transparent;
+  -webkit-text-stroke: 1.5px rgba(255,255,255,.12); pointer-events: none; user-select: none;
+}
+.page-banner__inner { position: relative; }
+.page-banner__title { color: var(--white); font-size: clamp(40px, 6vw, 68px); font-weight: 800; letter-spacing: -.03em; margin: 14px 0 14px; }
+.page-banner__title::after { content: "."; color: var(--red); }
+.page-banner__text { max-width: 560px; font-size: 17px; margin: 0; }
+.breadcrumb { display: flex; gap: 10px; font-size: 14px; font-weight: 700; font-family: var(--font-head); }
+.breadcrumb a { color: rgba(255,255,255,.7); }
+.breadcrumb a:hover { color: var(--white); }
+.breadcrumb span[aria-current] { color: var(--red); }
+.nav__link[aria-current="page"] { color: var(--red); }
+
+/* Inner pages: services panel sits right under the banner */
+.page-banner + .services { margin-top: 80px; }
+.page-banner + .testimonial, .page-banner + .contact, .page-banner + .team { padding-top: 100px; }
+
+/* Explore cards (home) */
+.explore__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
+.explore-card {
+  position: relative; display: flex; flex-direction: column; padding: 38px 30px 32px; border-radius: var(--radius);
+  background: var(--grey-100); border: 1px solid var(--grey-300); min-height: 280px; overflow: hidden;
+  transition: transform .3s, box-shadow .3s;
+}
+.explore-card:hover { transform: translateY(-8px); box-shadow: var(--shadow); }
+.explore-card h3 { font-size: 22px; }
+.explore-card p { flex: 1; }
+.explore-card__num { font-family: var(--font-head); font-size: 50px; font-weight: 800; color: transparent; -webkit-text-stroke: 1.5px var(--red); line-height: 1; margin-bottom: 22px; }
+.explore-card__link { font-weight: 700; color: var(--red); font-family: var(--font-head); font-size: 14px; }
+.explore-card::after { content: ""; position: absolute; right: 0; top: 0; border-left: 60px solid transparent; border-top: 60px solid var(--red); opacity: 0; transition: opacity .3s; }
+.explore-card:hover::after { opacity: 1; }
+.explore-card--dark { background: var(--black); border-color: var(--black); color: rgba(255,255,255,.72); }
+.explore-card--dark h3 { color: var(--white); }
+.explore-card--red { background: var(--red); border-color: var(--red); color: rgba(255,255,255,.88); }
+.explore-card--red h3, .explore-card--red .explore-card__link { color: var(--white); }
+.explore-card--red .explore-card__num { -webkit-text-stroke-color: var(--white); }
+.explore-card--red::after { border-top-color: var(--black); }
+
+/* Process (services) */
+.process__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; counter-reset: step; }
+.step { background: var(--white); border-radius: var(--radius); padding: 34px 28px; position: relative; border-bottom: 4px solid var(--red); }
+.step__num { display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: var(--black); color: var(--white); font-family: var(--font-head); font-weight: 800; margin-bottom: 22px; }
+.step h3 { font-size: 20px; }
+.step p { margin: 0; }
+
+@media (max-width: 960px) {
+  .explore__grid, .process__grid { grid-template-columns: 1fr 1fr; }
+  .page-banner { padding: 80px 0 70px; }
+}
+@media (max-width: 620px) {
+  .explore__grid, .process__grid { grid-template-columns: 1fr; }
+  .explore-card { min-height: 0; }
+}

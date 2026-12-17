@@ -8,7 +8,7 @@
 - Address: No. 4B, Makaru Close, off Aminu Kano Crescent, Wuse 2, Abuja, Nigeria
 - Phone: +234 809 900 0696, +234 805 499 0619
 - Email: info@smiich.com
-- Website: https://www.smiich.com
+- Website: https://smiich.vercel.app
 - Core values (SMIICH): Scrutiny, Motivation, Innovation, Integrity, Collaboration, High standard
 - Guiding principles: Technology, Innovation, Independence, Integrity
 - Team: chartered accountants, tax, audit and HR professionals (ICAN, CITN, ACCA, CIPM members) with 7 to 15 years in practice each and over 110 years of combined experience
@@ -26,15 +26,15 @@
 Equal Access International, German Development Corp., IDASA (Initiative for Data and Social Advancement), Indigent Youth Education and Care Foundation, Maaruf Foundation, PAYPRO, Paths Global, Shanpepe Enterprise Nigeria, Iceage Table Water, Asnag Agro Business, WIF Access Ltd, Archi Plus Dev. Ltd, Omaron Projects and Contracts Ltd, Harvey Investment Trust Ltd, Wanda Organic, Digital Media.
 
 ## Pages
-- [Home](https://www.smiich.com/): overview and frequently asked questions
-- [About](https://www.smiich.com/about): who we are, mission, vision and core values
-- [Services](https://www.smiich.com/services): all services, how we work and service FAQs
-  - [Audit and Assurance](https://www.smiich.com/services/audit-and-assurance)
-  - [Taxation](https://www.smiich.com/services/taxation)
-  - [Accounting](https://www.smiich.com/services/accounting)
-  - [Head Hunting and HR](https://www.smiich.com/services/head-hunting-and-hr)
-  - [Company Law](https://www.smiich.com/services/company-law)
-  - [Training and Performance Management](https://www.smiich.com/services/training-and-performance-management)
-- [Team](https://www.smiich.com/team): consultant profiles and qualifications
-- [Clients](https://www.smiich.com/clients): client list and testimonial
-- [Contact](https://www.smiich.com/contact): address, phone, email, map and consultation form
+- [Home](https://smiich.vercel.app/): overview and frequently asked questions
+- [About](https://smiich.vercel.app/about): who we are, mission, vision and core values
+- [Services](https://smiich.vercel.app/services): all services, how we work and service FAQs
+  - [Audit and Assurance](https://smiich.vercel.app/services/audit-and-assurance)
+  - [Taxation](https://smiich.vercel.app/services/taxation)
+  - [Accounting](https://smiich.vercel.app/services/accounting)
+  - [Head Hunting and HR](https://smiich.vercel.app/services/head-hunting-and-hr)
+  - [Company Law](https://smiich.vercel.app/services/company-law)
+  - [Training and Performance Management](https://smiich.vercel.app/services/training-and-performance-management)
+- [Team](https://smiich.vercel.app/team): consultant profiles and qualifications
+- [Clients](https://smiich.vercel.app/clients): client list and testimonial
+- [Contact](https://smiich.vercel.app/contact): address, phone, email, map and consultation form

@@ -49,8 +49,9 @@ The form opens the visitor's email app addressed to info@smiich.com.
 To receive submissions directly instead, connect a form service (e.g. Formspree) in `assets/js/main.js`.
 
 ## SEO / AEO notes
-- Main site address (canonical links, sitemap, robots.txt, llms.txt, structured data): `https://www.smiich.com`.
-  `smiich.com` and `smiich.vercel.app` both redirect permanently to it.
+- Site address used in canonical links, sitemap, robots.txt, llms.txt and structured data: `https://smiich.vercel.app`.
+  If you connect a custom domain (e.g. smiich.com), replace that address in every file:
+  `grep -rl "smiich.vercel.app" . | xargs sed -i 's#https://smiich.vercel.app#https://www.smiich.com#g'`
 - Each page has its own title, description, canonical URL, Open Graph/Twitter tags and schema.org JSON-LD
   (ProfessionalService, WebSite, WebPage, BreadcrumbList, FAQPage, Service, Person).
 - After launch: add the site to Google Search Console and Bing Webmaster Tools, submit `sitemap.xml`,

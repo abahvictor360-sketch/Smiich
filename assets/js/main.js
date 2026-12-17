@@ -98,7 +98,7 @@
 
   const initials = (name) => name.split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join("").toUpperCase();
   const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-  const photoSrc = (m) => `assets/images/team/${m.photo}.jpg`;
+  const photoSrc = (m) => `/assets/images/team/${m.photo}.jpg`;
 
   /* ---------- Render team ---------- */
   const grid = document.getElementById("teamGrid");

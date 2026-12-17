@@ -11,6 +11,11 @@ services.html         Services + how we work
 team.html             Team profiles (click for full bio) + team profile table
 clients.html          Client testimonial + client list
 contact.html          Contact details, form and map
+404.html              Page-not-found page
+robots.txt            Search engine and AI crawler rules
+sitemap.xml           List of pages for Google/Bing
+llms.txt              Plain-text company summary for AI answer engines
+site.webmanifest      App icon details
 vercel.json           Clean URLs on Vercel (/about instead of /about.html)
 assets/css/style.css  Black / red / white theme
 assets/js/main.js     Team profiles, menu, animations, contact form
@@ -19,7 +24,7 @@ assets/images/        Photos and logo
 
 ## Adding your own photos
 Drop files with these exact names into `assets/images/` and the site picks them up automatically
-(until then it falls back to the photos taken from the profile deck).
+(replace the existing file with the same name; the current ones are photos taken from the profile deck).
 
 | File | Where it shows | Suggested size |
 |------|----------------|----------------|
@@ -40,3 +45,12 @@ Drop files with these exact names into `assets/images/` and the site picks them 
 ## Contact form
 The form opens the visitor's email app addressed to info@smiich.com.
 To receive submissions directly instead, connect a form service (e.g. Formspree) in `assets/js/main.js`.
+
+## SEO / AEO notes
+- Site address used in canonical links, sitemap, robots.txt, llms.txt and structured data: `https://smiich.vercel.app`.
+  If you connect a custom domain (e.g. smiich.com), replace that address in every file:
+  `grep -rl "smiich.vercel.app" . | xargs sed -i 's#https://smiich.vercel.app#https://www.smiich.com#g'`
+- Each page has its own title, description, canonical URL, Open Graph/Twitter tags and schema.org JSON-LD
+  (ProfessionalService, WebSite, WebPage, BreadcrumbList, FAQPage, Service, Person).
+- After launch: add the site to Google Search Console and Bing Webmaster Tools, submit `sitemap.xml`,
+  and create a Google Business Profile with exactly the same name, address and phone number.

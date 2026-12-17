@@ -1,15 +1,274 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-NG">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SMIICH Consults | Audit, Tax, Accounting &amp; HR Consulting in Abuja</title>
-  <meta name="description" content="SMIICH is a 21st century modernist consulting firm in Abuja, Nigeria, delivering Audit & Assurance, Taxation, Accounting, Training, Performance Management, HR and Company Law services." />
+  <title>SMIICH Consults | Audit, Tax &amp; Accounting Firm in Abuja</title>
+  <meta name="description" content="SMIICH Consults is an Abuja consulting firm for audit and assurance, tax compliance, accounting, recruitment, company registration and IFRS/IPSAS training." />
+  <link rel="canonical" href="https://smiich.vercel.app/" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="author" content="SMIICH Consults" />
+  <meta name="theme-color" content="#0b0b0b" />
+  <meta name="geo.region" content="NG-FC" />
+  <meta name="geo.placename" content="Abuja" />
+
+  <!-- Open Graph / social sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="SMIICH Consults" />
+  <meta property="og:locale" content="en_NG" />
+  <meta property="og:title" content="SMIICH Consults | Audit, Tax &amp; Accounting Firm in Abuja" />
+  <meta property="og:description" content="SMIICH Consults is an Abuja consulting firm for audit and assurance, tax compliance, accounting, recruitment, company registration and IFRS/IPSAS training." />
+  <meta property="og:url" content="https://smiich.vercel.app/" />
+  <meta property="og:image" content="https://smiich.vercel.app/assets/images/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="SMIICH Consults: Audit, Tax, Accounting and HR consulting in Abuja" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="SMIICH Consults | Audit, Tax &amp; Accounting Firm in Abuja" />
+  <meta name="twitter:description" content="SMIICH Consults is an Abuja consulting firm for audit and assurance, tax compliance, accounting, recruitment, company registration and IFRS/IPSAS training." />
+  <meta name="twitter:image" content="https://smiich.vercel.app/assets/images/og-image.jpg" />
+
+  <!-- Icons -->
+  <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/assets/images/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" as="image" href="/assets/images/hero.jpg" fetchpriority="high" />
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/css/style.css" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b0b0b'/%3E%3Cpath d='M7 25V20M12 25V17M17 25V14M22 25V10' stroke='%23d7191c' stroke-width='3.4'/%3E%3Cpath d='M5 15C12 14 19 11 25 5' stroke='%23fff' stroke-width='2' fill='none'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="/assets/css/style.css" />
+
+  <!-- Structured data (schema.org) -->
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": [
+    "ProfessionalService",
+    "AccountingService"
+   ],
+   "@id": "https://smiich.vercel.app/#organization",
+   "name": "SMIICH Consults",
+   "alternateName": "SMIICH",
+   "url": "https://smiich.vercel.app/",
+   "logo": "https://smiich.vercel.app/assets/images/logo.png",
+   "image": "https://smiich.vercel.app/assets/images/og-image.jpg",
+   "description": "SMIICH Consults is a professional consulting firm in Abuja, Nigeria providing audit and assurance, taxation, accounting, human resources and recruitment, company law and training services to businesses, NGOs and public institutions.",
+   "slogan": "Restoring confidence in every business decision",
+   "email": "info@smiich.com",
+   "telephone": "+234-809-900-0696",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "No. 4B, Makaru Close, off Aminu Kano Crescent, Wuse 2",
+    "addressLocality": "Abuja",
+    "addressRegion": "Federal Capital Territory",
+    "addressCountry": "NG"
+   },
+   "areaServed": {
+    "@type": "Country",
+    "name": "Nigeria"
+   },
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "CAC RC Number",
+    "value": "RC 1667095"
+   },
+   "contactPoint": [
+    {
+     "@type": "ContactPoint",
+     "contactType": "customer service",
+     "telephone": "+234-809-900-0696",
+     "email": "info@smiich.com",
+     "areaServed": "NG",
+     "availableLanguage": [
+      "English"
+     ]
+    },
+    {
+     "@type": "ContactPoint",
+     "contactType": "sales",
+     "telephone": "+234-805-499-0619",
+     "areaServed": "NG",
+     "availableLanguage": [
+      "English"
+     ]
+    }
+   ],
+   "knowsAbout": [
+    "Audit and assurance",
+    "Forensic audit",
+    "Taxation in Nigeria",
+    "VAT",
+    "PAYE",
+    "Withholding tax",
+    "IFRS",
+    "IPSAS",
+    "Bookkeeping",
+    "Payroll management",
+    "ERP deployment",
+    "Recruitment",
+    "Human resource management",
+    "Company registration",
+    "NGO registration",
+    "Performance management"
+   ],
+   "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "SMIICH Consults services",
+    "itemListElement": [
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "@id": "https://smiich.vercel.app/services#audit",
+       "name": "Audit and Assurance",
+       "description": "Statutory audits, internal audits, revenue audits, inventory and management audits, forensic audit and investigation."
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "@id": "https://smiich.vercel.app/services#taxation",
+       "name": "Taxation",
+       "description": "Direct and indirect tax, excise duties, withholding tax (WHT), VAT, PAYE, tax arrears and tax compliance in Nigeria."
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "@id": "https://smiich.vercel.app/services#accounting",
+       "name": "Accounting",
+       "description": "Budgeting, inventory management and accounting, accounting system development, bookkeeping, payroll management, ERP deployment and training."
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "@id": "https://smiich.vercel.app/services#hr",
+       "name": "Head Hunting and HR",
+       "description": "Recruitment and selection, staff compensation, payroll, labour law compliance, workforce planning, training and personnel development."
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "@id": "https://smiich.vercel.app/services#company-law",
+       "name": "Company Law",
+       "description": "Company and business name registration, trademarks and copyrights, NGO and charitable trust registration."
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "@id": "https://smiich.vercel.app/services#training",
+       "name": "Training and Performance Management",
+       "description": "IFRS, IPSAS, audit and risk management training, performance management and improvement programmes."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://smiich.vercel.app/#website",
+   "url": "https://smiich.vercel.app/",
+   "name": "SMIICH Consults",
+   "inLanguage": "en-NG",
+   "publisher": {
+    "@id": "https://smiich.vercel.app/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://smiich.vercel.app/#webpage",
+   "url": "https://smiich.vercel.app/",
+   "name": "SMIICH Consults | Audit, Tax & Accounting Firm in Abuja",
+   "description": "SMIICH Consults is an Abuja consulting firm for audit and assurance, tax compliance, accounting, recruitment, company registration and IFRS/IPSAS training.",
+   "isPartOf": {
+    "@id": "https://smiich.vercel.app/#website"
+   },
+   "about": {
+    "@id": "https://smiich.vercel.app/#organization"
+   },
+   "inLanguage": "en-NG",
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://smiich.vercel.app/assets/images/og-image.jpg"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://smiich.vercel.app/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is SMIICH Consults?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "SMIICH Consults is a professional consulting firm based in Wuse 2, Abuja, Nigeria (RC 1667095). It provides audit and assurance, taxation, accounting, human resources and recruitment, company law and training services to businesses, NGOs and public institutions."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Where is SMIICH Consults located?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "SMIICH Consults is located at No. 4B, Makaru Close, off Aminu Kano Crescent, Wuse 2, Abuja, Nigeria. You can call 0809 900 0696 or 0805 499 0619, or email info@smiich.com."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What services does SMIICH Consults offer?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "SMIICH offers six core services: audit and assurance, taxation, accounting (including bookkeeping, payroll and ERP deployment), head hunting and HR, company law (company, business name and NGO registration), and training and performance management."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Who are the consultants at SMIICH?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The SMIICH team is made up of chartered accountants, tax, audit and HR professionals who are members of bodies such as ICAN, CITN, ACCA and CIPM. Each consultant has between 7 and 15 years in practice, with over 110 years of combined experience."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What types of organisations does SMIICH work with?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "SMIICH works with private companies, NGOs, foundations and development partners. Clients include Equal Access International, German Development Corp., IDASA, PAYPRO, Paths Global and Maaruf Foundation."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What does SMIICH stand for?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "SMIICH stands for the firm's core values: Scrutiny, Motivation, Innovation, Integrity, Collaboration and High standard."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I book a consultation with SMIICH?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You can book a free consultation by calling 0809 900 0696, emailing info@smiich.com, or using the contact form on the SMIICH website. You can also visit the office in Wuse 2, Abuja."
+     }
+    }
+   ]
+  }
+ ]
+}
+  </script>
 </head>
 <body>
 
@@ -33,7 +292,7 @@
   <!-- ============ HEADER ============ -->
   <header class="header" id="header">
     <div class="container header__inner">
-      <a href="index.html" class="logo" aria-label="SMIICH home">
+      <a href="/" class="logo" aria-label="SMIICH home">
         <span class="logo__word">SMIICH</span>
         <svg class="logo__chart" viewBox="0 0 64 40" aria-hidden="true">
           <g fill="#d7191c">
@@ -52,12 +311,12 @@
       </a>
 
       <nav class="nav" id="nav" aria-label="Main">
-        <a href="index.html" class="nav__link is-active" aria-current="page">Home</a>
-        <a href="about.html" class="nav__link">About</a>
-        <a href="services.html" class="nav__link">Services</a>
-        <a href="team.html" class="nav__link">Our Team</a>
-        <a href="clients.html" class="nav__link">Clients</a>
-        <a href="contact.html" class="nav__link">Contact</a>
+        <a href="/" class="nav__link is-active" aria-current="page">Home</a>
+        <a href="/about" class="nav__link">About</a>
+        <a href="/services" class="nav__link">Services</a>
+        <a href="/team" class="nav__link">Our Team</a>
+        <a href="/clients" class="nav__link">Clients</a>
+        <a href="/contact" class="nav__link">Contact</a>
       </nav>
 
       <div class="header__actions">
@@ -65,7 +324,7 @@
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
           0809 900 0696
         </a>
-        <a href="contact.html" class="btn btn--red">Free Consultation</a>
+        <a href="/contact" class="btn btn--red">Free Consultation</a>
         <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
           <span></span><span></span><span></span>
         </button>
@@ -99,19 +358,19 @@
             across audit, tax, accounting, training and human resources.
           </p>
           <div class="hero__cta">
-            <a href="contact.html" class="btn-arrow">
+            <a href="/contact" class="btn-arrow">
               Let's Talk With Us
               <span class="btn-arrow__icon">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
               </span>
             </a>
-            <a href="services.html" class="link-underline">Explore our services</a>
+            <a href="/services" class="link-underline">Explore our services</a>
           </div>
         </div>
 
         <div class="hero__visual reveal reveal--delay">
           <div class="hero__frame">
-            <img src="assets/images/hero.jpg" onerror="this.onerror=null;this.src='assets/images/meeting.jpg'" alt="SMIICH consultants in a client meeting" />
+            <img src="/assets/images/hero.jpg" alt="SMIICH Consults team in a client meeting at their Abuja office" width="1000" height="1000" fetchpriority="high" decoding="async" />
           </div>
           <span class="hero__tri hero__tri--1" aria-hidden="true"></span>
           <span class="hero__tri hero__tri--2" aria-hidden="true"></span>
@@ -137,7 +396,7 @@
 
         <article class="fcard fcard--image reveal reveal--delay">
           <div class="fcard__img">
-            <img src="assets/images/service-audit.jpg" onerror="this.onerror=null;this.src='assets/images/office.jpg'" alt="" />
+            <img src="/assets/images/service-audit.jpg" alt="Audit and assurance services by SMIICH Consults" width="800" height="500" loading="lazy" decoding="async" />
           </div>
           <div class="fcard__body fcard__body--black">
             <span class="fcard__icon">
@@ -157,7 +416,7 @@
             </span>
           </div>
           <div class="fcard__img">
-            <img src="assets/images/service-tax.jpg" onerror="this.onerror=null;this.src='assets/images/meeting.jpg'" alt="" />
+            <img src="/assets/images/service-tax.jpg" alt="Tax compliance consultants at SMIICH Consults" width="800" height="500" loading="lazy" decoding="async" />
           </div>
         </article>
       </div>
@@ -172,30 +431,72 @@
           <p class="section-head__sub">Value for our clients comes first: first before ourselves and certainly before profit.</p>
         </div>
         <div class="explore__grid">
-          <a href="about.html" class="explore-card reveal">
+          <a href="/about" class="explore-card reveal">
             <span class="explore-card__num">01</span>
             <h3>About Us</h3>
             <p>Who we are, our mission, vision and the SMIICH core values.</p>
             <span class="explore-card__link">Learn more →</span>
           </a>
-          <a href="services.html" class="explore-card explore-card--dark reveal reveal--delay">
+          <a href="/services" class="explore-card explore-card--dark reveal reveal--delay">
             <span class="explore-card__num">02</span>
             <h3>Our Services</h3>
             <p>Audit &amp; assurance, taxation, accounting, HR, company law and training.</p>
             <span class="explore-card__link">View services →</span>
           </a>
-          <a href="team.html" class="explore-card reveal reveal--delay2">
+          <a href="/team" class="explore-card reveal reveal--delay2">
             <span class="explore-card__num">03</span>
             <h3>Our Team</h3>
             <p>Meet the chartered professionals behind every SMIICH engagement.</p>
             <span class="explore-card__link">Meet the team →</span>
           </a>
-          <a href="clients.html" class="explore-card explore-card--red reveal reveal--delay3">
+          <a href="/clients" class="explore-card explore-card--red reveal reveal--delay3">
             <span class="explore-card__num">04</span>
             <h3>Our Clients</h3>
             <p>The organisations that trust us, and what they say about us.</p>
             <span class="explore-card__link">See our clients →</span>
           </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="faq section section--grey" id="faq">
+      <div class="container faq__grid">
+        <div class="faq__intro reveal">
+          <span class="eyebrow">Frequently Asked Questions</span>
+          <h2 class="section-title">Questions about SMIICH Consults</h2>
+          <p>Quick answers about who we are, what we do and how to work with us. Can't find your question? Talk to us directly.</p>
+          <a href="/contact" class="btn btn--red">Ask Us a Question</a>
+        </div>
+        <div class="faq__list reveal reveal--delay">
+          <details class="faq__item" open>
+            <summary><h3>What is SMIICH Consults?</h3><span class="faq__icon" aria-hidden="true"></span></summary>
+            <p>SMIICH Consults is a professional consulting firm based in Wuse 2, Abuja, Nigeria (RC 1667095). It provides audit and assurance, taxation, accounting, human resources and recruitment, company law and training services to businesses, NGOs and public institutions.</p>
+          </details>
+          <details class="faq__item">
+            <summary><h3>Where is SMIICH Consults located?</h3><span class="faq__icon" aria-hidden="true"></span></summary>
+            <p>SMIICH Consults is located at No. 4B, Makaru Close, off Aminu Kano Crescent, Wuse 2, Abuja, Nigeria. You can call 0809 900 0696 or 0805 499 0619, or email info@smiich.com.</p>
+          </details>
+          <details class="faq__item">
+            <summary><h3>What services does SMIICH Consults offer?</h3><span class="faq__icon" aria-hidden="true"></span></summary>
+            <p>SMIICH offers six core services: audit and assurance, taxation, accounting (including bookkeeping, payroll and ERP deployment), head hunting and HR, company law (company, business name and NGO registration), and training and performance management.</p>
+          </details>
+          <details class="faq__item">
+            <summary><h3>Who are the consultants at SMIICH?</h3><span class="faq__icon" aria-hidden="true"></span></summary>
+            <p>The SMIICH team is made up of chartered accountants, tax, audit and HR professionals who are members of bodies such as ICAN, CITN, ACCA and CIPM. Each consultant has between 7 and 15 years in practice, with over 110 years of combined experience.</p>
+          </details>
+          <details class="faq__item">
+            <summary><h3>What types of organisations does SMIICH work with?</h3><span class="faq__icon" aria-hidden="true"></span></summary>
+            <p>SMIICH works with private companies, NGOs, foundations and development partners. Clients include Equal Access International, German Development Corp., IDASA, PAYPRO, Paths Global and Maaruf Foundation.</p>
+          </details>
+          <details class="faq__item">
+            <summary><h3>What does SMIICH stand for?</h3><span class="faq__icon" aria-hidden="true"></span></summary>
+            <p>SMIICH stands for the firm&#x27;s core values: Scrutiny, Motivation, Innovation, Integrity, Collaboration and High standard.</p>
+          </details>
+          <details class="faq__item">
+            <summary><h3>How do I book a consultation with SMIICH?</h3><span class="faq__icon" aria-hidden="true"></span></summary>
+            <p>You can book a free consultation by calling 0809 900 0696, emailing info@smiich.com, or using the contact form on the SMIICH website. You can also visit the office in Wuse 2, Abuja.</p>
+          </details>
         </div>
       </div>
     </section>
@@ -207,12 +508,12 @@
     <div class="footer__cta">
       <div class="container footer__cta-inner">
         <h2>Ready to make confident business decisions?</h2>
-        <a href="contact.html" class="btn btn--white">Talk to a Consultant</a>
+        <a href="/contact" class="btn btn--white">Talk to a Consultant</a>
       </div>
     </div>
     <div class="container footer__grid">
       <div class="footer__brand">
-        <a href="index.html" class="logo logo--light" aria-label="SMIICH home">
+        <a href="/" class="logo logo--light" aria-label="SMIICH home">
           <span class="logo__word">SMIICH</span>
           <svg class="logo__chart" viewBox="0 0 64 40" aria-hidden="true">
             <g fill="#d7191c">
@@ -229,30 +530,30 @@
       <div>
         <h4>Company</h4>
         <ul>
-          <li><a href="about.html">About Us</a></li>
-          <li><a href="team.html">Our Team</a></li>
-          <li><a href="clients.html">Clients</a></li>
-          <li><a href="contact.html">Contact</a></li>
+          <li><a href="/about">About Us</a></li>
+          <li><a href="/team">Our Team</a></li>
+          <li><a href="/clients">Clients</a></li>
+          <li><a href="/contact">Contact</a></li>
         </ul>
       </div>
       <div>
         <h4>Services</h4>
         <ul>
-          <li><a href="services.html">Audit &amp; Assurance</a></li>
-          <li><a href="services.html">Taxation</a></li>
-          <li><a href="services.html">Accounting</a></li>
-          <li><a href="services.html">Head Hunting &amp; HR</a></li>
-          <li><a href="services.html">Company Law</a></li>
+          <li><a href="/services#audit">Audit &amp; Assurance</a></li>
+          <li><a href="/services#taxation">Taxation</a></li>
+          <li><a href="/services#accounting">Accounting</a></li>
+          <li><a href="/services#hr">Head Hunting &amp; HR</a></li>
+          <li><a href="/services#company-law">Company Law</a></li>
         </ul>
       </div>
       <div>
         <h4>Contact</h4>
-        <ul class="footer__contact">
+        <address class="footer__address"><ul class="footer__contact">
           <li>No. 4B, Makaru Close, off Aminu Kano Crescent, Wuse 2, Abuja</li>
           <li><a href="tel:+2348099000696">0809 900 0696</a></li>
           <li><a href="tel:+2348054990619">0805 499 0619</a></li>
           <li><a href="mailto:info@smiich.com">info@smiich.com</a></li>
-        </ul>
+        </ul></address>
       </div>
     </div>
     <div class="footer__bottom">
@@ -263,6 +564,6 @@
     </div>
   </footer>
 
-  <script src="assets/js/main.js"></script>
+  <script src="/assets/js/main.js" defer></script>
 </body>
 </html>

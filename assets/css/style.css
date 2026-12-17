@@ -621,3 +621,28 @@ input:focus, select:focus, textarea:focus { outline: 2px solid var(--red); borde
   .explore__grid, .process__grid { grid-template-columns: 1fr; }
   .explore-card { min-height: 0; }
 }
+
+/* Map section (contact page) */
+.map-section { padding: 0; }
+.map-section__head { margin-bottom: 36px; }
+.map-section__wrap { position: relative; height: 520px; background: var(--grey-100); border-top: 4px solid var(--red); border-bottom: 4px solid var(--black); }
+.map-section__frame { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.map-section__overlay { position: relative; height: 100%; display: flex; align-items: center; pointer-events: none; }
+.map-card {
+  pointer-events: auto; width: 320px; background: var(--black); color: rgba(255,255,255,.78);
+  padding: 34px 30px 30px; border-radius: var(--radius); box-shadow: 0 24px 50px -20px rgba(0,0,0,.6);
+  border-left: 5px solid var(--red);
+}
+.map-card h3 { color: var(--white); font-size: 21px; margin-bottom: 10px; }
+.map-card p { margin-bottom: 16px; }
+.map-card__pin { width: 52px; height: 52px; border-radius: 50%; background: var(--red); display: grid; place-items: center; margin-bottom: 18px; }
+.map-card__pin svg { fill: var(--white); width: 24px; height: 24px; }
+.map-card__list { list-style: none; margin: 0 0 22px; padding: 16px 0 0; border-top: 1px solid rgba(255,255,255,.14); display: grid; gap: 6px; }
+.map-card__list a:hover { color: var(--white); }
+.map-card .btn--red:hover { background: var(--white); color: var(--black); }
+@media (max-width: 760px) {
+  .map-section__wrap { height: auto; }
+  .map-section__frame { position: relative; height: 340px; display: block; }
+  .map-section__overlay { height: auto; padding: 0; width: 100%; }
+  .map-card { width: 100%; border-radius: 0; border-left: 0; border-top: 5px solid var(--red); }
+}

@@ -1,7 +1,7 @@
-# SMIICH Consults — Website
+# SMIICH Consults Website
 
 Static website for SMIICH Consults (Abuja, Nigeria), built from the SMIICH consulting profile.
-Pure HTML, CSS and JavaScript — no build step. Open `index.html` or deploy the folder as-is (e.g. Vercel, Netlify).
+Pure HTML, CSS and JavaScript, no build step. Open `index.html` or deploy the folder as-is (e.g. Vercel, Netlify).
 
 ## Structure
 ```
@@ -18,7 +18,7 @@ assets/images/        Photos and logo
 ```
 
 ## Adding your own photos
-Drop files with these exact names into `assets/images/` — the site picks them up automatically
+Drop files with these exact names into `assets/images/` and the site picks them up automatically
 (until then it falls back to the photos taken from the profile deck).
 
 | File | Where it shows | Suggested size |

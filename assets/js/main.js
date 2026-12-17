@@ -1,4 +1,4 @@
-/* SMIICH Consults — site interactions */
+/* SMIICH Consults: site interactions */
 (function () {
   "use strict";
 
@@ -49,7 +49,7 @@
       bio: [
         "Ikechukwu is a diversified management professional specialising in Audit, Risk Management, Accounting, Financial Advisory, Tax Arrears and Human Capital Development, with more than 10 years' cognate experience in Banking, Compliance/Internal Control, Multinational/NGO Audits and Performance Management Consultancy.",
         "He holds an MBA in Finance from Nasarawa State University, Keffi, and is a member of the Institute of Chartered Accountants of Nigeria (ICAN) and the Institute of Internal Auditors Nigeria (IIA).",
-        "An astute professional — ex-Bank Inspector, Forensic Auditor, Tax Consultant and passionate trainer — he has contributed to the revenue growth of several clients. He has worked at Union Bank of Nigeria as an Internal Auditor, at Ayeye & Co as Finance and Accounts Manager, and with Rochas Foundation Inc. as Administrative and Liaison Officer."
+        "An astute professional, ex-Bank Inspector, Forensic Auditor, Tax Consultant and passionate trainer, he has contributed to the revenue growth of several clients. He has worked at Union Bank of Nigeria as an Internal Auditor, at Ayeye & Co as Finance and Accounts Manager, and with Rochas Foundation Inc. as Administrative and Liaison Officer."
       ]
     },
     {
@@ -215,7 +215,7 @@
     });
     if (!ok) { note.textContent = "Please fill in your name, a valid email and a message."; return; }
     const d = Object.fromEntries(new FormData(form));
-    const subject = `Consultation request: ${d.service} — ${d.name}`;
+    const subject = `Consultation request: ${d.service} from ${d.name}`;
     const body = `Name: ${d.name}\nEmail: ${d.email}\nPhone: ${d.phone || "-"}\nService: ${d.service}\n\n${d.message}`;
     window.location.href = `mailto:info@smiich.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     note.textContent = "Thank you! Your email app should open with your message ready to send.";

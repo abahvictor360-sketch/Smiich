@@ -1,74 +1,74 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://smiich.vercel.app/</loc>
+    <loc>https://www.smiich.com/</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
-    <image:image><image:loc>https://smiich.vercel.app/assets/images/og-image.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.smiich.com/assets/images/og-image.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://smiich.vercel.app/services</loc>
+    <loc>https://www.smiich.com/services</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://smiich.vercel.app/about</loc>
+    <loc>https://www.smiich.com/about</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://smiich.vercel.app/team</loc>
+    <loc>https://www.smiich.com/team</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://smiich.vercel.app/clients</loc>
+    <loc>https://www.smiich.com/clients</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://smiich.vercel.app/contact</loc>
+    <loc>https://www.smiich.com/contact</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://smiich.vercel.app/services/audit-and-assurance</loc>
+    <loc>https://www.smiich.com/services/audit-and-assurance</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://smiich.vercel.app/services/taxation</loc>
+    <loc>https://www.smiich.com/services/taxation</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://smiich.vercel.app/services/accounting</loc>
+    <loc>https://www.smiich.com/services/accounting</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://smiich.vercel.app/services/head-hunting-and-hr</loc>
+    <loc>https://www.smiich.com/services/head-hunting-and-hr</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://smiich.vercel.app/services/company-law</loc>
+    <loc>https://www.smiich.com/services/company-law</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://smiich.vercel.app/services/training-and-performance-management</loc>
+    <loc>https://www.smiich.com/services/training-and-performance-management</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

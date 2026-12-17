@@ -229,7 +229,7 @@
     const d = Object.fromEntries(new FormData(form));
     const subject = `Consultation request: ${d.service} — ${d.name}`;
     const body = `Name: ${d.name}\nEmail: ${d.email}\nPhone: ${d.phone || "-"}\nService: ${d.service}\n\n${d.message}`;
-    window.location.href = `mailto:smiichconsult@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    window.location.href = `mailto:info@smiich.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     note.textContent = "Thank you! Your email app should open with your message ready to send.";
     form.reset();
   });

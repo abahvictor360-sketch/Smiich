@@ -32,5 +32,5 @@ Drop files with these exact names into `assets/images/` — the site picks them 
 | `team/richard-fashipe.jpg` | Team: Richard O. Fashipe | 〃 |
 
 ## Contact form
-The form opens the visitor's email app addressed to smiichconsult@gmail.com.
+The form opens the visitor's email app addressed to info@smiich.com.
 To receive submissions directly instead, connect a form service (e.g. Formspree) in `assets/js/main.js`.

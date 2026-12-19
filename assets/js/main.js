@@ -176,9 +176,11 @@
   /* ---------- Reveal + counters ---------- */
   const animateCount = (el) => {
     const target = +el.dataset.count, suffix = el.dataset.suffix || "";
-    const start = performance.now(), dur = 1600;
+    const dur = 1600;
+    let start = null;
     const tick = (t) => {
-      const p = Math.min((t - start) / dur, 1);
+      if (start === null) start = t;
+      const p = Math.min(Math.max((t - start) / dur, 0), 1);
       const v = Math.round(target * (1 - Math.pow(1 - p, 3)));
       el.textContent = v.toLocaleString() + suffix;
       if (p < 1) requestAnimationFrame(tick);
